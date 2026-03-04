@@ -1,0 +1,11 @@
+# 可执行文件
+moly
+moly.exe
+*.exe
+
+# build 生成的临时文件
+embedded_script.go
+
+# Go
+*.test
+go.sum

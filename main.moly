@@ -1,0 +1,5 @@
+# Moly 默认示例（可直接 moly run main.moly）
+put("Hello Moly!")
+put(1 + 2 * 3)
+put(type(True))
+abayo

@@ -1,0 +1,37 @@
+# 条件分支：if / elif / else
+x = 2
+if x == 0:
+    put("zero")
+elif x == 1:
+    put("one")
+elif x == 2:
+    put("two")
+else:
+    put("other")
+
+# 逻辑运算
+a = 1
+b = 2
+if a < 2 and b == 2:
+    put("and ok")
+if a > 0 or b > 10:
+    put("or ok")
+
+# 计数循环：for 循环名(变量, 起始, 结束[, 步长])
+for count(i, 0, 5):
+    put("i =", i)
+
+# 条件循环（类似 while）：for 循环名(条件表达式)
+n = 0
+for loop(n < 3):
+    put("n =", n)
+    n = n + 1
+
+# 带 break 的循环
+for outer(i, 0, 5):
+    for inner(j, 0, 5):
+        put("outer", i, "inner", j)
+        if j == 2:
+            break outer
+put("done")
+abayo

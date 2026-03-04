@@ -1,0 +1,49 @@
+# Moly 语言特性概览
+
+# 变量与类型
+a = 1
+b = "hello"
+c = True
+put(type(a), type(b), type(c))
+
+# 列表
+li = [1, 2, 3]
+li.add(4)
+li.add(0, 0)
+put(li)
+put(li[0], li.find(2))
+li[1] = 99
+li.del(0)
+put(li[:2])
+
+# 字典
+dic = {}
+dic.add("a", 1)
+dic.add("b", 2)
+put(dic)
+put(dic["a"])
+dic["b"] = 99
+dic.del("a")
+put(len(dic))
+
+# in / not in
+put(1 in li)
+put("b" in dic)
+put(0 not in li)
+
+# 条件与循环
+if len(li) > 0:
+    put("list not empty")
+for loop(i, 0, 3):
+    put("i =", i)
+
+# 自定义函数与多返回值
+def add(a, b):
+    return a + b
+put(add(1, 2))
+
+def swap(x, y):
+    return y, x
+put(swap(3, 4))
+
+abayo

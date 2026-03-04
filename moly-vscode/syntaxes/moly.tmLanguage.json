@@ -1,0 +1,97 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Moly",
+  "scopeName": "source.moly",
+  "patterns": [
+    { "include": "#comment" },
+    { "include": "#string" },
+    { "include": "#number" },
+    { "include": "#keywords" },
+    { "include": "#builtinFunctions" },
+    { "include": "#constants" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comment": {
+      "patterns": [
+        {
+          "name": "comment.line.number-sign.moly",
+          "match": "#.*$"
+        }
+      ]
+    },
+    "string": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.moly",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            { "name": "constant.character.escape.moly", "match": "\\\\." }
+          ]
+        }
+      ]
+    },
+    "number": {
+      "patterns": [
+        {
+          "name": "constant.numeric.moly",
+          "match": "\\b\\d+(?:\\.\\d+)?\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.moly",
+          "match": "\\b(?:for|break|if|elif|else|and|or)\\b"
+        },
+        {
+          "name": "keyword.other.moly",
+          "match": "\\b(?:put|abayo)\\b"
+        }
+      ]
+    },
+    "builtinFunctions": {
+      "patterns": [
+        {
+          "name": "support.function.builtin.moly",
+          "match": "\\b(?:int|str|float|type)\\b(?=\\s*\\()"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "name": "constant.language.boolean.moly",
+          "match": "\\b(?:true|false)\\b"
+        }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        {
+          "name": "keyword.operator.comparison.moly",
+          "match": "(?:==|!=|<=|>=|<|>)"
+        },
+        {
+          "name": "keyword.operator.assignment.moly",
+          "match": "="
+        },
+        {
+          "name": "keyword.operator.arithmetic.moly",
+          "match": "(?:\\+|-|\\*|/)"
+        },
+        {
+          "name": "punctuation.separator.moly",
+          "match": "[,:]"
+        },
+        {
+          "name": "punctuation.brackets.moly",
+          "match": "[()]"
+        }
+      ]
+    }
+  }
+}
+

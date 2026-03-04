@@ -1,0 +1,35 @@
+{
+  "name": "moly-language",
+  "displayName": "Moly Language",
+  "description": "Syntax highlighting for the Moly language (.moly).",
+  "version": "0.0.1",
+  "publisher": "moly",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "configurationDefaults": {
+      "[moly]": {
+        "editor.autoIndent": "full"
+      }
+    },
+    "languages": [
+      {
+        "id": "moly",
+        "aliases": ["Moly", "moly"],
+        "extensions": [".moly"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "moly",
+        "scopeName": "source.moly",
+        "path": "./syntaxes/moly.tmLanguage.json"
+      }
+    ]
+  }
+}

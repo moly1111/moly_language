@@ -1,0 +1,26 @@
+# None 字面量
+x = None
+put(type(x))
+put(x == None)
+
+# 多返回值解包
+def swap(a, b):
+    return b, a
+u, v = swap(1, 2)
+put(u, v)
+
+# 函数默认参数
+def greet(name, prefix="Hello, "):
+    return prefix + name
+put(greet("Moly"))
+put(greet("Moly", "Hi, "))
+
+# try / except
+try:
+    put("try 体执行")
+    put(not_defined)
+except e:
+    put("捕获到错误:", e)
+
+put("done")
+abayo
